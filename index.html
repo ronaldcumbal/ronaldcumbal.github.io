@@ -10,6 +10,28 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			/* Main text color (the template default #a2a2a2 is too light on white). */
+			#main { color: #787878; }
+
+			/* Publications list */
+			#four h3 { margin: 2em 0 1em 0; }
+			#four .publications { list-style: none; padding-left: 0; font-size: 0.85em; line-height: 1.6em; }
+			#four .publications li { padding-left: 0; margin-bottom: 1.25em; }
+			#four .pub-title { color: #555; }
+
+			/* Recent updates */
+			#three .news li { margin-bottom: 1.5em; }
+			#three .news-date { color: #555; }
+
+			/* Work in progress and Projects & Code */
+			.wip-badge { display: inline-block; margin-left: 0.5em; padding: 0 0.75em; border: 1px solid #c8962e; border-radius: 1em; color: #8a6414; font-size: 0.55em; letter-spacing: 0.05em; line-height: 1.8em; text-transform: uppercase; vertical-align: middle; }
+			.media-placeholder { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; width: 100%; margin: 0 0 1em 0; padding: 1em; border: 2px dashed #ccc; border-radius: 0.35em; color: #999; font-size: 0.85em; text-align: center; }
+			#projects video, #projects img.media { display: block; width: 100%; margin: 0 0 1em 0; border-radius: 0.35em; }
+			.work-item .media-placeholder { margin-bottom: 1.5em; }
+			#projects h3 { margin-bottom: 0.5em; }
+			#projects .project-meta { font-size: 0.85em; line-height: 1.6em; }
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -17,12 +39,11 @@
 			<header id="header">
 				<div class="inner">
 					<a href="#" class="image avatar"><img src="images/avatar.jpg" alt="" /></a>
-					<h1><strong></h1>
 					<p style="color: rgb(30, 30, 39);">Contact: ronald.cumbal[at]it.uu.se</p>
-					<h1><a href="#two"><strong>Selected Work</a></h1>
-					<h1><a href="#three"><strong>Recent Updates</a></h1>
-					<h1><a href="#four"><strong>Publications</a></h1>
-					</p> 
+					<h1><a href="#two"><strong>Selected Work</strong></a></h1>
+					<h1><a href="#projects"><strong>Projects &amp; Code</strong></a></h1>
+					<h1><a href="#three"><strong>Recent Updates</strong></a></h1>
+					<h1><a href="#four"><strong>Publications</strong></a></h1>
 				</div>
 			</header>
 
@@ -35,10 +56,11 @@
 							<h2>Ronald Cumbal</h2>
 						</header>
 						<p>
-						I'm currently a postdoc researcher at the <a href="https://www.uu.se/en/department/information-technology">Department of Information Technology</a> at <a href="https://www.uu.se/en">Uppsala University</a>. I obtained my <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1840732&dswid=8463">PhD</a> at KTH Royal Institute of Technology and <a href="https://repository.tudelft.nl/record/uuid:3225628c-9b90-4ee8-b355-9401cd75ca13">MSc</a> at TU Delft. 
+						I work on embodied AI for human-robot interaction, building systems for real-robot deployment. My research is grounded in human-robot interaction and mixed-methods studies, and now extends to new areas: vision-language(-action) models and preference alignment. I am passionate about bridging technical innovation and user-centered design to create systems that are safe, aligned, and beneficial to people.
 						</p>
 						<p>
-						My research focuses on human-robot interaction, human-centered AI, and applied machine learning, with a particular interest in developing autonomous agents that facilitate meaningful and engaging interactions. I design and train models for real-world deployment and use mixed-methods approaches to explore how robots can best support human experiences. I am passionate about bridging technical innovation and user-centered design to create systems that are safe, aligned, and beneficial to people.</p>
+						I recently joined the <a href="https://www.lucs.lu.se/research/site/">Situated Interactions with Embodied Agents (SITE)</a> group at <a href="https://www.lunduniversity.lu.se/">Lund University</a> as a postdoctoral researcher. Before that, I was a postdoc at the <a href="https://www.uu.se/en/department/information-technology">Department of Information Technology</a> at <a href="https://www.uu.se/en">Uppsala University</a>. I obtained my <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1840732&dswid=8463">PhD</a> at KTH Royal Institute of Technology and <a href="https://repository.tudelft.nl/record/uuid:3225628c-9b90-4ee8-b355-9401cd75ca13">MSc</a> at TU Delft.
+						</p>
 						<!-- <ul class="actions">
 							<li><a href="#" class="button">Learn More</a></li>
 						</ul> -->
@@ -49,6 +71,20 @@
 						<h2>Selected Work</h2>
 						<div class="row">
 							<article class="col-6 col-12-xsmall work-item">
+								<div class="media-placeholder">Coming soon</div>
+								<h3>Upcoming paper <span class="wip-badge">Coming soon</span></h3>
+								<p>Details will be shared soon.</p>
+							</article>
+							<article class="col-6 col-12-xsmall work-item">
+								<!-- TODO (end of December 2026): replace the placeholder with the simulation video.
+								Copy videos/2026CHI.html to videos/vla_sim.html, point it at vla_sim.mp4, then use:
+								<a href="videos/vla_sim.html" class="image fit thumb" data-poptrox="iframe,800x480"><img src="images/thumbs/vla_sim.png" alt="" /></a>
+								-->
+								<div class="media-placeholder">Simulation video coming at the end of December 2026</div>
+								<h3>Vision-Language-Action Model in Simulation <span class="wip-badge">Work in progress</span></h3>
+								<p>An early look at my current work on vision-language-action models for robot control, running in simulation.</p>
+							</article>
+							<article class="col-6 col-12-xsmall work-item">
 								<a href="videos/2026CHI.html" class="image fit thumb" data-poptrox="iframe,800x480"><img src="images/thumbs/01_chi2026.png" alt="" /></a>
 								<h3>A Collaborative Crowdsourcing Approach to Design eHMIs for Autonomous Vehicles</h3>
 								<p>CHI 2026
@@ -58,7 +94,8 @@
 							<article class="col-6 col-12-xsmall work-item">
 								<a href="images/fulls/02_icra2026_paper.png" class="image fit thumb"><img src="images/thumbs/02_icra2026.png" alt="" /></a>
 								<h3>Visual Reasoning Models for Social Human-Robot Interactions</h3>
-								<p>ICRA 2026 [In Press]
+								<p>ICRA 2026
+									<a href="https://doi.org/10.1109/ICRA57385.2026.11696256">[doi] </a>
 									<a href="https://arxiv.org/abs/2603.03942" alt="">[arXiv] </a>
 								</p>							
 							</article>
@@ -109,23 +146,211 @@
 						</div>
 					</section>
 
+				<!-- Projects & Code -->
+					<section id="projects">
+						<h2>Projects &amp; Code</h2>
+						<div class="row">
+							<article class="col-6 col-12-xsmall">
+								<!-- TODO: replace the placeholder with a GIF or video, e.g.
+								<img class="media" src="images/projects/hri-system.gif" alt="" />
+								<video src="videos/hri-system.mp4" autoplay muted loop playsinline></video>
+								-->
+								<div class="media-placeholder">GIF / video coming soon</div>
+								<h3>Human-Robot Interaction System</h3>
+								<p class="project-meta">
+									<!-- TODO: results line and repository link -->
+									<strong>Results:</strong> [to be added]<br />
+									<a href="https://github.com/ronaldcumbal" class="icon brands fa-github"> Code on GitHub</a>
+								</p>
+							</article>
+							<article class="col-6 col-12-xsmall">
+								<!-- TODO: replace the placeholder with a GIF or video, e.g.
+								<img class="media" src="images/projects/dpo-alignment.gif" alt="" />
+								<video src="videos/dpo-alignment.mp4" autoplay muted loop playsinline></video>
+								-->
+								<div class="media-placeholder">GIF / video coming soon</div>
+								<h3>DPO Alignment with Free-Form Critiques and Ratings</h3>
+								<p class="project-meta">
+									<!-- TODO: results line and repository link -->
+									<strong>Results:</strong> [to be added]<br />
+									<a href="https://github.com/ronaldcumbal" class="icon brands fa-github"> Code on GitHub</a>
+								</p>
+							</article>
+						</div>
+					</section>
+
 				<!-- Three -->
 					<section id="three">
 						<h2>Recent Updates</h2>
-						<ul style="list-style-type:circle;">
-						<li>2025 August</li>
-							I volunteered with the Mujeres de Frente collective to lead beginner robotic lessons during their summer school. We built playful simple machines with the children of mothers who are part of the collective's educational program. It was a fun experience that I hope will take place again next year.
-							<br><br>
-							<a href="https://mujeresdefrente.org/" class="image fit thumb" data-content="Custom Text"><img src="images/mdf1.jpg" alt="" /></a>
-						<!-- <li>2024</li> -->
-						<!-- <li>2023</li> -->
-						</ul> 
+						<ul class="news" style="list-style-type:circle;">
+							<li>
+								<span class="news-date">2026 December</span><br />
+								I joined the <a href="https://www.lucs.lu.se/research/site/">Situated Interactions with Embodied Agents (SITE)</a> group at <a href="https://www.lunduniversity.lu.se/">Lund University</a> as a postdoctoral researcher.
+							</li>
+							<li>
+								<span class="news-date">2026 June</span><br />
+								Our US patent <a href="https://patents.google.com/patent/US12664986B2">Interruption Response by an Artificial Intelligence Character</a> (US 12,664,986 B2) was granted.
+							</li>
+							<li>
+								<span class="news-date">2026 June</span><br />
+								Our paper <a href="https://doi.org/10.1109/ICRA57385.2026.11696256">Lightweight Visual Reasoning for Socially-Aware Robots</a> was published at ICRA 2026.
+							</li>
+							<li>
+								<span class="news-date">2026 April</span><br />
+								Our paper <a href="https://doi.org/10.1145/3772318.3791228">A Collaborative Crowdsourcing Method for Designing External Interfaces for Autonomous Vehicles</a> was published at CHI 2026.
+							</li>
+							<li>
+								<span class="news-date">2025 August</span><br />
+								I volunteered with the Mujeres de Frente collective to lead beginner robotic lessons during their summer school. We built playful simple machines with the children of mothers who are part of the collective's educational program. It was a fun experience that I hope will take place again next year.
+								<br><br>
+								<a href="https://mujeresdefrente.org/" class="image fit thumb" data-content="Custom Text"><img src="images/mdf1.jpg" alt="" /></a>
+							</li>
+						</ul>
 					</section>
 
 				<!-- Four -->
 					<section id="four">
 						<h2>Publications</h2>
-						<!-- <script src="https://bibbase.org/show?bib=https%3A%2F%2Fbibbase.org%2Fnetwork%2Ffiles%2FYw4Nfj9hG2Ea2iSXG&noBootstrap=1&jsonp=1&hidemenu=true&folding=true&theme=dividers"></script>  -->
+						<h3>2026</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Interruption Response by an Artificial Intelligence Character</span><br />
+								James R Kennedy, Reshmashree Bangalore Kantharaju, Maike Paetzel-Pruesmann, <strong>Ronald Cumbal</strong>, and Komath Naveen Kumar<br />
+								<em>US Patent 12,664,986 B2</em> <a href="https://patents.google.com/patent/US12664986B2">[patent]</a>
+							</li>
+							<li>
+								<span class="pub-title">Lightweight Visual Reasoning for Socially-Aware Robots</span><br />
+								Alessio Galatolo, <strong>Ronald Cumbal</strong>, Alexandros Rouchitsas, Katie Winkle, Didem Gürdür Broo, and Ginevra Castellano<br />
+								<em>2026 IEEE International Conference on Robotics and Automation (ICRA)</em> <a href="https://doi.org/10.1109/ICRA57385.2026.11696256">[doi]</a> <a href="https://arxiv.org/abs/2603.03942">[arXiv]</a>
+							</li>
+							<li>
+								<span class="pub-title">A Collaborative Crowdsourcing Method for Designing External Interfaces for Autonomous Vehicles</span><br />
+								<strong>Ronald Cumbal</strong>, Marcus Göransson, Alexandros Rouchitsas, Didem Gürdür Broo, and Ginevra Castellano<br />
+								<em>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</em> <a href="https://doi.org/10.1145/3772318.3791228">[doi]</a> <a href="https://arxiv.org/abs/2602.08090">[arXiv]</a>
+							</li>
+						</ul>
+						<h3>2025</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Why Report Failed Interactions With Robots?! Towards Vignette-based Interaction Quality</span><br />
+								Agnes Axelsson, Merle Reimann, <strong>Ronald Cumbal</strong>, Hannah Pelikan, and Divesh Lala<br />
+								<em>arXiv preprint</em> <a href="https://arxiv.org/abs/2508.10603">[arXiv]</a>
+							</li>
+							<li>
+								<span class="pub-title">Crowdsourcing eHMI Designs: A Participatory Approach to Autonomous Vehicle-Pedestrian Communication</span><br />
+								<strong>Ronald Cumbal</strong>, Didem Gurdur Broo, and Ginevra Castellano<br />
+								<em>2025 34th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)</em> <a href="https://doi.org/10.1109/RO-MAN63969.2025.11217633">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Visualizing Confidence in Delivery Robots: Insights from Two Online Studies</span><br />
+								<strong>Ronald Cumbal</strong>, Natalia Calvo-Barajas, Marina Escobar-Planas, Alexandros Rouchitsas, and Ginevra Castellano<br />
+								<em>Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems</em> <a href="https://doi.org/10.1145/3706599.3719695">[doi]</a>
+							</li>
+						</ul>
+						<h3>2024</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Let Me Finish First-The Effect of Interruption-Handling Strategy on the Perceived Personality of a Social Agent</span><br />
+								<strong>Ronald Cumbal</strong>, Reshmashree Kantharaju, Maike Paetzel-Prüsmann, and James Kennedy<br />
+								<em>Proceedings of the 24th ACM International Conference on Intelligent Virtual Agents</em> <a href="https://doi.org/10.1145/3652988.3673916">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Speaking Transparently: Social Robots in Educational Settings</span><br />
+								<strong>Ronald Cumbal</strong> and Olov Engwall<br />
+								<em>Companion of the 2024 ACM/IEEE International Conference on Human-Robot Interaction</em> <a href="https://doi.org/10.1145/3610978.3640717">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Robots Beyond Borders: The Role of Social Robots in Spoken Second Language Practice</span><br />
+								<strong>Ronald Cumbal</strong><br />
+								<em>PhD thesis, KTH Royal Institute of Technology</em> <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1840732">[thesis]</a>
+							</li>
+						</ul>
+						<h3>2023</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Stereotypical nationality representations in HRI: perspectives from international young adults</span><br />
+								<strong>Ronald Cumbal</strong>, Agnes Axelsson, Shivam Mehta, and Olov Engwall<br />
+								<em>Frontiers in Robotics and AI</em> <a href="https://doi.org/10.3389/frobt.2023.1264614">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Managing turn-taking in human-robot interactions: The case of projections and overlaps, and the anticipation of turn design by human participants</span><br />
+								Ali Reza Majlesi, <strong>Ronald Cumbal</strong>, Olov Engwall, Sarah Gillet, Silvia Kunitz, Gustav Lymer, Catrin Norrby, and Sylvaine Tuncer<br />
+								<em>Social Interaction. Video-based Studies of Human Sociality</em> <a href="https://doi.org/10.7146/si.v6i1.137380">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Human-Robot Conversational Interaction (HRCI)</span><br />
+								Donald McMillan, Razan Jaber, Benjamin R Cowan, Joel E Fischer, Bahar Irfan, <strong>Ronald Cumbal</strong>, Nima Zargham, and Minha Lee<br />
+								<em>Companion of the 2023 ACM/IEEE International Conference on Human-Robot Interaction</em> <a href="https://doi.org/10.1145/3568294.3579954">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Socio-cultural perception of robot backchannels</span><br />
+								Olov Engwall, <strong>Ronald Cumbal</strong>, and Ali Reza Majlesi<br />
+								<em>Frontiers in Robotics and AI</em> <a href="https://doi.org/10.3389/frobt.2023.988042">[doi]</a>
+							</li>
+						</ul>
+						<h3>2022</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Shaping unbalanced multi-party interactions through adaptive robot backchannels</span><br />
+								<strong>Ronald Cumbal</strong>, Daniel Alexander Kazzi, Vincent Winberg, and Olov Engwall<br />
+								<em>Proceedings of the 22nd ACM International Conference on Intelligent Virtual Agents</em> <a href="https://dl.acm.org/doi/10.1145/3514197.3549680">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Adaptive robot discourse for language acquisition in adulthood</span><br />
+								<strong>Ronald Cumbal</strong><br />
+								<em>2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI)</em> <a href="https://doi.org/10.1109/HRI53351.2022.9889517">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Is a wizard-of-oz required for robot-led conversation practice in a second language?</span><br />
+								Olov Engwall, José Lopes, and <strong>Ronald Cumbal</strong><br />
+								<em>International Journal of Social Robotics</em> <a href="https://doi.org/10.1007/s12369-021-00849-8">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Identification of low-engaged learners in robot-led second language conversations with adults</span><br />
+								Olov Engwall, <strong>Ronald Cumbal</strong>, José Lopes, Mikael Ljung, and Linnea Månsson<br />
+								<em>ACM Transactions on Human-Robot Interaction (THRI)</em> <a href="https://doi.org/10.1145/3503799">[doi]</a>
+							</li>
+						</ul>
+						<h3>2021</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Learner and teacher perspectives on robot-led L2 conversation practice</span><br />
+								Olov Engwall, José Lopes, <strong>Ronald Cumbal</strong>, Gustav Berndtson, Ruben Lindström, Patrik Ekman, Eric Hartmanis, Emelie Jin, Ella Johnston, Gara Tahir, et al.<br />
+								<em>ReCALL</em> <a href="https://doi.org/10.1017/S0958344022000027">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Reducing Communication Failures in Robot Education</span><br />
+								<strong>Ronald Cumbal</strong>, Olov Engwall, and José Lopes
+							</li>
+							<li>
+								<span class="pub-title">“You don’t understand me!”: Comparing ASR results for L1 and L2 speakers of Swedish</span><br />
+								<strong>Ronald Cumbal</strong>, Birger Moell, José Lopes, and Olov Engwall<br />
+								<em>Interspeech 2021</em> <a href="https://doi.org/10.21437/Interspeech.2021-2140">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Exploring Non-verbal Gaze Behavior in Groups Mediated by an Adaptive Robot</span><br />
+								Catherine F Weldon, Sarah Gillet, <strong>Ronald Cumbal</strong>, and Iolanda Leite<br />
+								<em>Companion of the 2021 ACM/IEEE International Conference on Human-Robot Interaction</em> <a href="https://doi.org/10.1145/3434074.3447192">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Robot Gaze Can Mediate Participation Imbalance in Groups with Different Skill Levels</span><br />
+								Sarah Gillet, <strong>Ronald Cumbal</strong>, André Pereira, José Lopes, Olov Engwall, and Iolanda Leite<br />
+								<em>Proceedings of the 2021 ACM/IEEE International Conference on Human-Robot Interaction</em> <a href="https://doi.org/10.1145/3434073.3444670">[doi]</a>
+							</li>
+						</ul>
+						<h3>2020</h3>
+						<ul class="publications">
+							<li>
+								<span class="pub-title">Detection of Listener Uncertainty in Robot-Led Second Language Conversation Practice</span><br />
+								<strong>Ronald Cumbal</strong>, José Lopes, and Olov Engwall<br />
+								<em>Proceedings of the 2020 International Conference on Multimodal Interaction</em> <a href="https://doi.org/10.1145/3382507.3418873">[doi]</a>
+							</li>
+							<li>
+								<span class="pub-title">Uncertainty in Robot Assisted Second Language Conversation Practice</span><br />
+								<strong>Ronald Cumbal</strong>, José Lopes, and Olov Engwall<br />
+								<em>Companion of the 2020 ACM/IEEE International Conference on Human-Robot Interaction</em> <a href="https://doi.org/10.1145/3371382.3378306">[doi]</a>
+							</li>
+						</ul>
 					</section>
 			</div>
 

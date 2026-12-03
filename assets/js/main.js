@@ -93,6 +93,9 @@
 
 			}
 
+	// External links open in a new tab.
+		$('a[href^="http"]').attr({ target: '_blank', rel: 'noopener' });
+
 	// Main Sections: Two.
 
 		// Lightbox gallery.
